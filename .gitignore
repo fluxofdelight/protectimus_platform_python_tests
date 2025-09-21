@@ -1,0 +1,8 @@
+.pytest_cache/
+**/__pycache__
+.idea/*
+configs/
+/src/Platform_Test_Framework.egg-info/
+logs/
+results/*
+src/db/tokens_secrets.json

@@ -1,0 +1,4 @@
+class PinFormat:
+
+    PIN_BEFORE_OTP = "PIN_BEFORE_OTP"
+    PIN_AFTER_OTP = "PIN_AFTER_OTP"

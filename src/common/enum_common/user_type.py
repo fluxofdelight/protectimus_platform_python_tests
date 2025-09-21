@@ -1,0 +1,4 @@
+class UserType:
+
+    DEFAULT_USER = "DEFAULT_USER"
+    SELF_USER = "SELF_USER"

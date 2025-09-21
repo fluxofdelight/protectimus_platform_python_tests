@@ -1,0 +1,15 @@
+class EnrollmentResult:
+
+    PENDING = "PENDING"
+    SUCCEEDED = "SUCCEEDED"
+    FAILED = "FAILED"
+
+
+class EnrollmentStatus:
+
+    STARTED = "STARTED"
+    SUCCEEDED = "SUCCEEDED"
+    EXHAUSTED = "EXHAUSTED"
+    EXPIRED = "EXPIRED"
+    CANCELED = "CANCELED"
+    BYPASSED = "BYPASSED"
