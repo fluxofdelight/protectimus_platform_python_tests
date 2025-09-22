@@ -27,7 +27,7 @@ class TestEditWinlogonSettings:
         Expected result:
             1. All Winlogon settings were successfully edited
         """
-        resource.winlogon_token_type = SoftwareTokens.SMS
+        resource.winlogon_token_type = SoftwareTokens.SMART
         resource.object_id = db.resources.get_random_resource(json_output=True)[0]["id"]
         resource.local_winlogon_settings = resource.get_local_winlogon_settings(
             local_user_auto=True,
@@ -163,9 +163,7 @@ class TestEditWinlogonSettings:
 
     @pytest.mark.negative
     @pytest.mark.parametrize(
-        "token_type",
-        [i for i in list(t.token_type_new.keys())
-         if i not in (SoftwareTokens.SMART, SoftwareTokens.MAIL, SoftwareTokens.SMS)]
+        "token_type", [i for i in list(t.token_type_new.keys()) if i not in SoftwareTokens.__all__]
     )
     def test_edit_winlogon_settings_with_invalid_token_type(self, api, db, token_type, superuser, expected_code=400):
         """

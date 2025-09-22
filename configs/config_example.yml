@@ -1,0 +1,41 @@
+Platform:
+
+  environments:
+    api:
+      api_key: secret
+      api_login: admin@protectimus.com
+      api_url: http://api.localhost/
+      client_id: 1
+      superuser_id: 1
+      password: =S3cREt_P@sSW0rd=
+      ss_login: user
+      ss_password: =S3cREt_P@sSW0rd=
+      ss_address: some_address
+    web:
+      browser: Chrome
+      email: admin@protectimus.com
+      host: http://localhost/
+      web_password: =S3cREt_P@sSW0rd=
+
+  general:
+    configuration:
+      smpp: null
+      sms: SMSC
+      smsc:
+        smsc_login: protectimus1
+        smsc_password: =S3cREt_P@sSW0rd=
+    log:
+      colorize: true
+      format: <green>{time}</green> {level} | {message}
+      level: INFO
+      remove_stderr: false
+
+  mailhog:
+    host: http://localhost:8025/
+
+  postgres:
+    connector: postgresql
+    database: protectimus
+    host: localhost
+    password: =S3cREt_P@sSW0rd=
+    user: postgres
